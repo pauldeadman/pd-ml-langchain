@@ -10,3 +10,5 @@ The Microsoft Graph API has hundred's of function calls and application has a to
 ![HLD](Images-graph-agent/HLD-Graph-Agent.png)
 
 
+1. [Azure Entra](graph-agent-v1-entra.md)
+2. 
