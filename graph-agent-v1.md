@@ -13,4 +13,4 @@ The Microsoft Graph API has hundred's of function calls and application has a to
 1. [Azure Entra](graph-agent-v1-entra.md)
 2. [M365 Email](graph-agent-v1-m365.md)
 3. [Error Handling)(graph-agent-v1-errors.md)
-4. 
+
