@@ -9,6 +9,7 @@ The Microsoft Graph API has hundred's of function calls and application has a to
 
 ![HLD](Images-graph-agent/HLD-Graph-Agent.png)
 
+## Examples of operation
 
 1. [Azure Entra](graph-agent-v1-entra.md)
 2. [M365 Email](graph-agent-v1-m365.md)
