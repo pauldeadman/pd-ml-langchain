@@ -1,1 +1,28 @@
+# Delegated Access
+
+## Login
+![](Images-graph-agent/me_Login-Safe.png)
+
+## Identity
+![](Images-graph-agent/me_signed-in-Safe.png)
+
+## Show TO-DO Lists
+![](Images-graph-agent/me_list_TODOLists-Safe.png)
+
+![](Images-graph-agent/me_list_TODOLists-Outlook-Safe.png)
+
+## Create TO-DO List
+![](Images-graph-agent/me_TODOList_Create-Safe.png)
+
+![](Images-graph-agent/me_TODOList_Create-Outlook-Safe.png)
+
+## Create TO-DO Item
+![](Images-graph-agent/me_TODO_Create-Safe.png)
+
+![](Images-graph-agent/me_TODO_Create-Outlook-Safe.png)
+
+## Update TO-DO Item
+![](Images-graph-agent/me_TODO_Update_OK-Safe.png)
+
+![](Images-graph-agent/me_TODO_Update-Outlook-Safe.png)
 
