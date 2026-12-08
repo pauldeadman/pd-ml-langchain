@@ -28,3 +28,9 @@
 
 ![](Images-graph-agent/me_TODO_Update-Outlook-Safe.png)
 
+## Add attachment TO-DO Item
+![](Images-graph-agent/me_TODO_Add_Attachment2-Safe.png)
+
+![](Images-graph-agent/me_TODO_Add_Attachment-Outlook2-Safe.png)
+
+![](Images-graph-agent/me_TODO_Add_Attachment-Outlook-Excel2-Safe.png)
