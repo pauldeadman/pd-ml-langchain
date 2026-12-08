@@ -26,6 +26,16 @@ If the users enters the wrong group name a help response is returned.
 ## List Device Owners
 ![DeviceOwner](Images-graph-agent/Device-Owners-OK-Safe.png)
 
+# Create Groups
+
+![Create Group](Images-graph-agent/Group-Create-Safe.png)
+
+![Create Group Entra](Images-graph-agent/Group-Create-Entra-Safe.png)
+
+![Create Group Altered](Images-graph-agent/Group-Create-Altered-Safe.png)
+
+![Create Group Altered Entra](Images-graph-agent/Group-Create-Altered-Entra-Safe.png)
+
 # Read and Write chained requests
 
 ## Update Group Owner
