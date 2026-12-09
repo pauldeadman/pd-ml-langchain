@@ -11,9 +11,10 @@ The Microsoft Graph API has hundred's of function calls and application has a to
 
 ## Examples of operation
 
-1. [Azure Entra](graph-agent-v1-entra.md)
-2. [M365 Email](graph-agent-v1-m365.md)
-3. [Error Handling](graph-agent-v1-errors.md)
-4. [ToDo with Delegate Acesss](graph-agent-v1-delegate-todo.md)
+1. [Multi LLM Support](graph-agent-v1-llm.md)
+2. [Azure Entra](graph-agent-v1-entra.md)
+3. [M365 Email](graph-agent-v1-m365.md)
+4. [Error Handling](graph-agent-v1-errors.md)
+5. [ToDo with Delegate Acesss](graph-agent-v1-delegate-todo.md)
 
 
